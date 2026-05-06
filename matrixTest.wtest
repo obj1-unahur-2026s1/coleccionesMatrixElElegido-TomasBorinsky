@@ -1,9 +1,28 @@
-
+import nave.*
+import personajes.*
 
 describe "group of tests " {
 
-  test "test 01" {
-    assert.equals(100, 50+50)
+  test "nave equilibrada" {
+    nave.sacarDeLaNave(neo)
+    assert.notThat(nave.elElegidoEstaEnLaNave())
   }
 
+  test "chocar nave"{
+    nave.chocar()
+    assert.that(nave.pasajeros()==[])
+  }
+  test "acelerar nave"{
+    nave.acelerar()
+    assert.that(morfeo.vitalidad()==7)
+  }
+
+  test "el elegido esta en la nave"{
+    assert.that(nave.elElegidoEstaEnLaNave())
+  }
+  
+  test "el elegido no esta en la nave"{
+    nave.sacarDeLaNave(neo)
+    assert.notThat(nave.elElegidoEstaEnLaNave())
+  }
 }
